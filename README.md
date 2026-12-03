@@ -12,7 +12,7 @@ Multimodal language models · Temporal grounding · AI agents
 | **OmniGround** | Omni-modal temporal grounding via attention-consistency training | **AAAI 2027** · Accepted | [Code](https://github.com/czx1220/OmniGround) · [Paper](https://arxiv.org/abs/2610.25929) |
 | **IterInject** | Feedback-guided indirect prompt injection against LLM agents | **Findings of EMNLP 2026** | [Code](https://github.com/czx1220/IterInject) · [Paper](https://openreview.net/forum?id=OBXkjB2JzD) |
 | **AVID-bench** | Audio-visual inconsistency understanding for omni-modal models | Preprint | [Code](https://github.com/czx1220/AVID-bench) · [Paper](https://arxiv.org/abs/2604.13593) |
-| **OptJail** | Dynamic optimization and safety indicator injection for text-to-image models | **CVPR 2026** · Initially accepted; subsequently rejected by PC for policy reasons | [Code](https://github.com/czx1220/OptJail-CVPR2026) · [Paper](https://arxiv.org/abs/2505.18979) · [Decision history](https://github.com/czx1220/OptJail-CVPR2026#news) |
+| **OptJail** | Dynamic optimization and safety indicator injection for text-to-image models | **CVPR 2026** · Initially accepted; subsequently rejected by PC for policy reasons | [Code](https://github.com/czx1220/optjail) · [Paper](https://arxiv.org/abs/2505.18979) · [Decision history](https://github.com/czx1220/optjail#news) |
 
 ## 🧩 Side Projects
 
