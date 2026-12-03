@@ -8,11 +8,10 @@ Multimodal language models · Temporal grounding · AI agents
 
 | Project | Research | Venue / Status | Links |
 | :--- | :--- | :--- | :--- |
-| **OmniGround** | Omni-modal temporal grounding via attention-consistency training | **AAAI 2027** · Accepted | [Code](https://github.com/czx1220/OmniGround) · [Paper](https://arxiv.org/abs/2610.25929) |
 | **SAPO** | Self-supervised attention policy optimization for temporal video grounding | **AAAI 2027** · Accepted | [Code](https://github.com/czx1220/SAPO) · [Paper](https://arxiv.org/abs/2610.25923) |
+| **OmniGround** | Omni-modal temporal grounding via attention-consistency training | **AAAI 2027** · Accepted | [Code](https://github.com/czx1220/OmniGround) · [Paper](https://arxiv.org/abs/2610.25929) |
 | **IterInject** | Feedback-guided indirect prompt injection against LLM agents | **Findings of EMNLP 2026** | [Code](https://github.com/czx1220/IterInject) · [Paper](https://openreview.net/forum?id=OBXkjB2JzD) |
-| **AVID** | Audio-visual inconsistency understanding for omni-modal models | Preprint | [Code](https://github.com/czx1220/AVID-bench) · [Paper](https://arxiv.org/abs/2604.13593) |
-| **OptJail** | Robustness evaluation of text-to-image safety pipelines | Research code | [Code](https://github.com/czx1220/OptJail-CCS2026) |
+| **AVID-bench** | Audio-visual inconsistency understanding for omni-modal models | Preprint | [Code](https://github.com/czx1220/AVID-bench) · [Paper](https://arxiv.org/abs/2604.13593) |
 
 ## 🧩 Side Projects
 
@@ -28,10 +27,11 @@ Things I build for research, creativity, and fun.
 ## 🛠 Engineering & Earlier Projects
 
 <details>
-<summary><strong>Explore 14 development projects, experiments, and learning repositories</strong></summary>
+<summary><strong>Explore 15 development projects, experiments, and learning repositories</strong></summary>
 
 | Repository | Focus |
 | :--- | :--- |
+| [OptJail](https://github.com/czx1220/OptJail-CCS2026) | Text-to-image safety research experiments. |
 | [Personal website](https://github.com/czx1220/czx1220.github.io) | Website source. |
 | [Siyuan Blog](https://github.com/czx1220/Siyuan-Blog) | A Django-based blog. |
 | [Secure Chatroom](https://github.com/czx1220/chatroom) | Encrypted messaging, face-recognition login, and content filtering. |
