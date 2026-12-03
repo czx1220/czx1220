@@ -12,6 +12,7 @@ Multimodal language models · Temporal grounding · AI agents
 | **OmniGround** | Omni-modal temporal grounding via attention-consistency training | **AAAI 2027** · Accepted | [Code](https://github.com/czx1220/OmniGround) · [Paper](https://arxiv.org/abs/2610.25929) |
 | **IterInject** | Feedback-guided indirect prompt injection against LLM agents | **Findings of EMNLP 2026** | [Code](https://github.com/czx1220/IterInject) · [Paper](https://openreview.net/forum?id=OBXkjB2JzD) |
 | **AVID-bench** | Audio-visual inconsistency understanding for omni-modal models | Preprint | [Code](https://github.com/czx1220/AVID-bench) · [Paper](https://arxiv.org/abs/2604.13593) |
+| **OptJail** | Dynamic optimization and safety indicator injection for text-to-image models | **CVPR 2026** · Initially accepted; subsequently rejected by PC for policy reasons | [Code](https://github.com/czx1220/OptJail-CCS2026) · [Paper](https://arxiv.org/abs/2505.18979) · [Decision history](https://github.com/czx1220/OptJail-CCS2026#news) |
 
 ## 🧩 Side Projects
 
@@ -27,11 +28,10 @@ Things I build for research, creativity, and fun.
 ## 🛠 Engineering & Earlier Projects
 
 <details>
-<summary><strong>Explore 15 development projects, experiments, and learning repositories</strong></summary>
+<summary><strong>Explore 14 development projects, experiments, and learning repositories</strong></summary>
 
 | Repository | Focus |
 | :--- | :--- |
-| [OptJail](https://github.com/czx1220/OptJail-CCS2026) | Text-to-image safety research experiments. |
 | [Personal website](https://github.com/czx1220/czx1220.github.io) | Website source. |
 | [Siyuan Blog](https://github.com/czx1220/Siyuan-Blog) | A Django-based blog. |
 | [Secure Chatroom](https://github.com/czx1220/chatroom) | Encrypted messaging, face-recognition login, and content filtering. |
